@@ -1,74 +1,77 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./banner.svg" />
-  <img src="./banner.svg" alt="Nguyễn Gia Kiệt — Full-Stack Developer" width="100%" />
-</picture>
+<img src="./banner.svg" alt="Nguyễn Gia Kiệt — Full-Stack Developer" width="100%" />
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/@giakiet22102006-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/giakiet22102006)
-[![VN.ITJobs Live](https://img.shields.io/badge/Live_Product-vnitjobs.me-0088FF?style=flat-square&logo=vercel&logoColor=white)](https://vnitjobs.me)
-[![TravelVN Live](https://img.shields.io/badge/Live_Product-TravelVN-10B981?style=flat-square&logo=vercel&logoColor=white)](https://travel-vn-kappa.vercel.app)
-[![Views](https://komarev.com/ghpvc/?username=giakiet22102006&color=0088FF&style=flat-square&label=Profile+Views)](https://github.com/giakiet22102006)
-
-<!-- Bỏ comment 2 dòng dưới khi ông muốn gắn LinkedIn & Email thật của mình -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/) -->
-<!-- [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com) -->
+[![Email](https://img.shields.io/badge/Email-giakiet2210.work%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:giakiet2210.work@gmail.com)
+[![VN.ITJobs Live](https://img.shields.io/badge/Live_Demo-vnitjobs.me-0088FF?style=flat-square&logo=vercel&logoColor=white)](https://vnitjobs.me)
+[![TravelVN Live](https://img.shields.io/badge/Live_Demo-TravelVN-10B981?style=flat-square&logo=vercel&logoColor=white)](https://travel-vn-kappa.vercel.app)
+[![Views](https://komarev.com/ghpvc/?username=giakiet22102006&color=0088FF&style=flat-square&label=Lượt+xem)](https://github.com/giakiet22102006)
 
 </div>
 
 ---
 
-## `whoami`
+## Giới Thiệu
 
-IT student & **Full-Stack Developer** in Vietnam focused on building production-ready web systems with clean backend architecture, measurable database performance, and defense-in-depth security.
+Xin chào, mình là **Nguyễn Gia Kiệt** — sinh viên Công nghệ Thông tin tại **TP. Hồ Chí Minh**, định hướng phát triển **Backend & Full-Stack Web Developer**.
 
-I like shipping real software that holds up under scrutiny — backed by automated tests, CI/CD pipelines, containerization, and clear architectural trade-offs.
+Mình tập trung xây dựng các ứng dụng web chạy thực tế với kiến trúc rõ ràng, tối ưu truy vấn cơ sở dữ liệu có đo đạc, phòng thủ bảo mật nhiều lớp, kiểm thử tự động và triển khai bài bản với Docker & CI/CD.
 
-> *"Evidence before assertions. Measure queries, test edge cases, and ship systems you can defend."*
+- **Hiện đang tìm kiếm:** Cơ hội **Thực tập sinh (Intern) / Fresher Backend hoặc Full-Stack** (Node.js, Express, Next.js, TypeScript, PostgreSQL, MongoDB) tại TP.HCM.
+- **Liên hệ trực tiếp:** [giakiet2210.work@gmail.com](mailto:giakiet2210.work@gmail.com)
 
 ---
 
-## Featured Projects
+## Dự Án Tiêu Biểu
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/giakiet22102006/tuyen-dung-IT">VN.ITJobs — IT Recruitment & Employer ATS</a></h3>
-      <p>Full-stack IT job board, Employer ATS, Admin CMS & Gemini AI assistant built with <b>Node.js, Express, MongoDB, Tailwind CSS v4 & Docker</b>.</p>
+      <h3><a href="https://github.com/giakiet22102006/tuyen-dung-IT">VN.ITJobs — Tuyển Dụng IT &amp; Employer ATS</a></h3>
+      <p>Nền tảng tuyển dụng IT, hệ thống ATS duyệt CV, cổng Admin CMS &amp; trợ lý Gemini AI với <b>Node.js, Express, MongoDB, Tailwind CSS v4 &amp; Docker</b>.</p>
       <ul>
-        <li><b>Zero-COLLSCAN</b> compound/multikey indexing (1–5 ms on 10k jobs)</li>
-        <li>Defense-in-depth: HttpOnly JWT + <code>tokenVersion</code>, 2FA/OTP, CSRF, Magic-Bytes PDF scan</li>
-        <li><b>738 Jest tests + 5 Playwright E2E</b> & CI/CD pipeline</li>
+        <li><b>Zero-COLLSCAN</b> (Compound/Multikey Index): độ trễ <b>1–5 ms</b> trên 10.000 việc làm</li>
+        <li>Bảo mật đa tầng: HttpOnly JWT + <code>tokenVersion</code>, Admin 2FA/OTP, CSRF, kiểm tra Magic Bytes PDF</li>
+        <li><b>738 Jest tests + 5 Playwright E2E</b> &amp; CI/CD (Node 22, Docker SIGTERM)</li>
       </ul>
-      <p><a href="https://vnitjobs.me"><b>Live Demo → vnitjobs.me</b></a></p>
+      <p>
+        <a href="https://vnitjobs.me"><b>Live Demo → vnitjobs.me</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/giakiet22102006/tuyen-dung-IT/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill">Antigravity Custom Theme Skill</a> ⭐ 74+</h3>
-      <p>Open-source <b>Agent Skill + cross-platform CDP daemon</b> that turns any wallpaper or aesthetic mood into a live 60fps glassmorphic IDE theme.</p>
+      <h3><a href="https://github.com/giakiet22102006/TravelVN">TravelVN (VN.TRAVEL) — Nền Tảng Đặt Tour Mini-OTA</a></h3>
+      <p>Hệ thống đặt tour đa ngày khởi hành &amp; cổng quản trị RBAC xây dựng với <b>Next.js 15, TypeScript, Prisma 6, PostgreSQL 16 &amp; Gemini AI</b>.</p>
       <ul>
-        <li>Zero-friction theme generation from local/web imagery</li>
-        <li>Cross-platform background daemon & live CSS injection</li>
-        <li>Community-adopted open-source tooling</li>
+        <li><b>Giữ chỗ nguyên tử 15 phút</b> (<code>updateMany</code> có điều kiện) chống oversell &amp; race condition</li>
+        <li><b>Signed Payment Webhook</b> (HMAC-SHA256 + <code>SELECT ... FOR UPDATE</code>) xử lý thanh toán muộn an toàn</li>
+        <li><b>130 Vitest + 129 API E2E + Playwright</b>, 12 ADRs &amp; PostgreSQL <code>EXPLAIN ANALYZE</code> benchmark</li>
       </ul>
-      <p><a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill"><b>Explore Repository →</b></a></p>
+      <p>
+        <a href="https://travel-vn-kappa.vercel.app"><b>Live Demo → TravelVN</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/giakiet22102006/TravelVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a>
+      </p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/giakiet22102006/TravelVN">TravelVN (VN.TRAVEL) — Mini-OTA Tour Booking Platform</a></h3>
-      <p>Full-stack tour booking & RBAC Admin Portal built with <b>Next.js 15, TypeScript, Prisma, PostgreSQL, Signed Webhooks, Loyalty System & Gemini AI</b>. — <a href="https://travel-vn-kappa.vercel.app"><b>Live Demo →</b></a></p>
+      <h3>
+        <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill">Antigravity Custom Theme Skill</a>
+        &nbsp;
+        <img src="https://img.shields.io/github/stars/giakiet22102006/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="GitHub Stars" align="absmiddle" />
+      </h3>
+      <p>Dự án mã nguồn mở (<b>MIT License</b>) kết hợp <b>AI Agent Skill + Cross-platform CDP Daemon</b> (Node.js ≥ 22 zero-dependency WebSocket) giúp tạo và hot-reload giao diện glassmorphism 60fps trên Antigravity (Windows / macOS / Linux) với kiến trúc <i>Zero Live Blur</i> không gây lag cuộn — <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill"><b>Xem Repository →</b></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Tech Stack
+## Kỹ Năng & Công Nghệ
 
-| Layer | Technologies |
+| Nhóm | Công nghệ sử dụng |
 | :--- | :--- |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![REST API](https://img.shields.io/badge/REST_%26_OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) |
 | **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white) ![Pug](https://img.shields.io/badge/Pug_SSR-A86454?style=flat-square&logo=pug&logoColor=white) |
-| **Database & Cache** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Upstash_Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| **DevOps, QA & AI** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) |
+| **Database & Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Upstash_Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **DevOps, QA & AI** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) |

@@ -147,9 +147,9 @@
 
       <text x="20" y="60" class="code-line"><tspan class="code-key">const</tspan> kiet = {</text>
       <text x="36" y="84" class="code-line">handle: <tspan class="code-str">"@giakiet22102006"</tspan>,</text>
-      <text x="36" y="108" class="code-line">focus: [<tspan class="code-str">"Systems"</tspan>, <tspan class="code-str">"Security"</tspan>, <tspan class="code-str">"AI"</tspan>],</text>
+      <text x="36" y="108" class="code-line">focus: [<tspan class="code-str">"Backend"</tspan>, <tspan class="code-str">"Security"</tspan>, <tspan class="code-str">"AI"</tspan>],</text>
       <text x="36" y="132" class="code-line">shipped: [<tspan class="code-str">"vnitjobs.me"</tspan>, <tspan class="code-str">"TravelVN"</tspan>],</text>
-      <text x="36" y="156" class="code-line">ossStars: <tspan class="code-num">74</tspan>, <tspan fill="#475569">// growing</tspan></text>
+      <text x="36" y="156" class="code-line">openTo: <tspan class="code-str">"Intern / Fresher · HCMC"</tspan></text>
       <text x="20" y="178" class="code-line">};<tspan class="pulse-b" fill="#22D3EE"> ▌</tspan></text>
     </g>
 
