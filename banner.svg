@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Nguyễn Gia Kiệt — Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B19" />
+      <stop offset="55%" stop-color="#0D1936" />
+      <stop offset="100%" stop-color="#071226" />
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="18%" cy="25%" r="48%">
+      <stop offset="0%" stop-color="#0088FF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0088FF" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="84%" cy="68%" r="42%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0088FF" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="280" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      fill: #F8FAFC;
+      letter-spacing: -0.6px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 500;
+      fill: #94A3B8;
+    }
+    .pill-text {
+      font-family: "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      fill: #38BDF8;
+      letter-spacing: 1.6px;
+    }
+    .tag-text {
+      font-family: "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      fill: #CBD5E1;
+      text-anchor: middle;
+    }
+    .code-line {
+      font-family: "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+      font-size: 13px;
+      fill: #64748B;
+    }
+    .code-key { fill: #38BDF8; }
+    .code-str { fill: #34D399; }
+    .code-num { fill: #FBBF24; }
+    .scan {
+      animation: scanMove 6s ease-in-out infinite;
+    }
+    .pulse-a {
+      animation: pulseDot 2.8s ease-in-out infinite;
+    }
+    .pulse-b {
+      animation: pulseDot 2.8s ease-in-out 1.4s infinite;
+    }
+    @keyframes scanMove {
+      0% { transform: translateY(-40px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateY(300px); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base backdrop -->
+    <rect width="1200" height="280" fill="url(#bg)" />
+    <rect width="1200" height="280" fill="url(#grid)" />
+    <rect width="1200" height="280" fill="url(#glowBlue)" />
+    <rect width="1200" height="280" fill="url(#glowCyan)" />
+
+    <!-- Animated horizontal scan beam -->
+    <rect class="scan" x="0" y="0" width="1200" height="36" fill="url(#scanBeam)" />
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)" />
+
+    <!-- Left content block -->
+    <g transform="translate(64, 52)">
+      <!-- Status pill -->
+      <rect x="0" y="0" width="290" height="28" rx="14" fill="#0F2547" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
+      <circle class="pulse-a" cx="18" cy="14" r="4" fill="#34D399" />
+      <text x="32" y="18" class="pill-text">FULL-STACK ENGINEER · VN</text>
+
+      <!-- Name -->
+      <text x="0" y="88" class="title">Nguyễn Gia Kiệt</text>
+
+      <!-- Tagline -->
+      <text x="0" y="124" class="subtitle">Backend Architecture · Defense-in-Depth Security · AI Web Apps</text>
+
+      <!-- Stack tags -->
+      <g transform="translate(0, 152)">
+        <rect x="0" y="0" width="152" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
+        <text x="76" y="19" class="tag-text">Node.js · Express</text>
+
+        <rect x="164" y="0" width="168" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
+        <text x="248" y="19" class="tag-text">Next.js · TypeScript</text>
+
+        <rect x="344" y="0" width="176" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
+        <text x="432" y="19" class="tag-text">MongoDB · PostgreSQL</text>
+
+        <rect x="532" y="0" width="132" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
+        <text x="598" y="19" class="tag-text">Docker · CI/CD</text>
+      </g>
+    </g>
+
+    <!-- Right terminal code card -->
+    <g transform="translate(770, 44)">
+      <rect x="0" y="0" width="370" height="192" rx="12" fill="#070D1F" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1" />
+      <!-- Window dots -->
+      <circle cx="20" cy="18" r="5" fill="#FF5F56" />
+      <circle cx="38" cy="18" r="5" fill="#FFBD2E" />
+      <circle cx="56" cy="18" r="5" fill="#27C93F" />
+      <line x1="0" y1="34" x2="370" y2="34" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1" />
+
+      <text x="20" y="60" class="code-line"><tspan class="code-key">const</tspan> kiet = {</text>
+      <text x="36" y="84" class="code-line">handle: <tspan class="code-str">"@giakiet22102006"</tspan>,</text>
+      <text x="36" y="108" class="code-line">focus: [<tspan class="code-str">"Systems"</tspan>, <tspan class="code-str">"Security"</tspan>, <tspan class="code-str">"AI"</tspan>],</text>
+      <text x="36" y="132" class="code-line">shipped: [<tspan class="code-str">"vnitjobs.me"</tspan>, <tspan class="code-str">"TravelVN"</tspan>],</text>
+      <text x="36" y="156" class="code-line">ossStars: <tspan class="code-num">74</tspan>, <tspan fill="#475569">// growing</tspan></text>
+      <text x="20" y="178" class="code-line">};<tspan class="pulse-b" fill="#22D3EE"> ▌</tspan></text>
+    </g>
+
+    <!-- Border frame -->
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" />
+  </g>
+</svg>
