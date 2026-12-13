@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Nguyễn Gia Kiệt — Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Nguyễn Gia Kiệt — Frontend &amp; Full-Stack Developer">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060B19" />
@@ -110,26 +110,26 @@
     <!-- Left content block -->
     <g transform="translate(64, 52)">
       <!-- Status pill -->
-      <rect x="0" y="0" width="290" height="28" rx="14" fill="#0F2547" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
+      <rect x="0" y="0" width="318" height="28" rx="14" fill="#0F2547" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
       <circle class="pulse-a" cx="18" cy="14" r="4" fill="#34D399" />
-      <text x="32" y="18" class="pill-text">FULL-STACK ENGINEER · VN</text>
+      <text x="32" y="18" class="pill-text">FRONTEND &amp; FULL-STACK · VN</text>
 
       <!-- Name -->
       <text x="0" y="88" class="title">Nguyễn Gia Kiệt</text>
 
       <!-- Tagline -->
-      <text x="0" y="124" class="subtitle">Backend Architecture · Defense-in-Depth Security · AI Web Apps</text>
+      <text x="0" y="124" class="subtitle">Frontend Craft · Full-Stack Architecture · Web Performance</text>
 
       <!-- Stack tags -->
       <g transform="translate(0, 152)">
-        <rect x="0" y="0" width="152" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
-        <text x="76" y="19" class="tag-text">Node.js · Express</text>
+        <rect x="0" y="0" width="168" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
+        <text x="84" y="19" class="tag-text">Next.js · TypeScript</text>
 
-        <rect x="164" y="0" width="168" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
-        <text x="248" y="19" class="tag-text">Next.js · TypeScript</text>
+        <rect x="180" y="0" width="152" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
+        <text x="256" y="19" class="tag-text">Node.js · Express</text>
 
         <rect x="344" y="0" width="176" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
-        <text x="432" y="19" class="tag-text">MongoDB · PostgreSQL</text>
+        <text x="432" y="19" class="tag-text">PostgreSQL · MongoDB</text>
 
         <rect x="532" y="0" width="132" height="30" rx="8" fill="#111C38" stroke="#1E3A5F" stroke-width="1" />
         <text x="598" y="19" class="tag-text">Docker · CI/CD</text>
@@ -147,7 +147,7 @@
 
       <text x="20" y="60" class="code-line"><tspan class="code-key">const</tspan> kiet = {</text>
       <text x="36" y="84" class="code-line">handle: <tspan class="code-str">"@giakiet22102006"</tspan>,</text>
-      <text x="36" y="108" class="code-line">focus: [<tspan class="code-str">"Backend"</tspan>, <tspan class="code-str">"Security"</tspan>, <tspan class="code-str">"AI"</tspan>],</text>
+      <text x="36" y="108" class="code-line">focus: [<tspan class="code-str">"Frontend"</tspan>, <tspan class="code-str">"Full-Stack"</tspan>, <tspan class="code-str">"AI"</tspan>],</text>
       <text x="36" y="132" class="code-line">shipped: [<tspan class="code-str">"vnitjobs.me"</tspan>, <tspan class="code-str">"TravelVN"</tspan>],</text>
       <text x="36" y="156" class="code-line">openTo: <tspan class="code-str">"Intern / Fresher · HCMC"</tspan></text>
       <text x="20" y="178" class="code-line">};<tspan class="pulse-b" fill="#22D3EE"> ▌</tspan></text>
