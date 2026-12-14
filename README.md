@@ -6,31 +6,31 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-giakietdev.id.vn-D9381E?style=flat-square&logo=vercel&logoColor=white)](https://giakietdev.id.vn)
+[![Portfolio](https://img.shields.io/badge/Portfolio-giakietdev.id.vn-B8350E?style=flat-square&logo=vercel&logoColor=white)](https://giakietdev.id.vn)
 [![Email](https://img.shields.io/badge/Email-giakiet2210.work%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:giakiet2210.work@gmail.com)
 [![TravelVN Live](https://img.shields.io/badge/Live_Demo-TravelVN-10B981?style=flat-square&logo=vercel&logoColor=white)](https://travel-vn-kappa.vercel.app)
 [![VN.ITJobs Live](https://img.shields.io/badge/Live_Demo-vnitjobs.me-0088FF?style=flat-square&logo=vercel&logoColor=white)](https://vnitjobs.me)
-[![Views](https://komarev.com/ghpvc/?username=giakiet22102006&color=0088FF&style=flat-square&label=Lượt+xem)](https://github.com/giakiet22102006)
+[![Views](https://komarev.com/ghpvc/?username=giakiet22102006&color=B8350E&style=flat-square&label=Views)](https://github.com/giakiet22102006)
 
 </div>
 
 <div align="center">
 
-*"Xây dựng giao diện tinh tế — làm chủ hệ thống từ pixel đến database."*
+*"Crafting crisp interfaces — owning the stack from pixels to database."*
 
 </div>
 
 ---
 
-## Giới Thiệu
+## About Me
 
-Xin chào, mình là **Nguyễn Gia Kiệt** — sinh viên Công nghệ Thông tin (K24, **HCMUTE**) tại **TP. Hồ Chí Minh**, định hướng **Frontend & Full-Stack Web Developer**.
+Hi, I'm **Nguyễn Gia Kiệt** — an IT undergraduate (**K24, HCMUTE**) based in **Ho Chi Minh City, Vietnam**, focused on **Frontend & Full-Stack Web Engineering**.
 
-Bắt đầu từ niềm đam mê xây dựng giao diện web chỉn chu và mượt mà, mình mở rộng sang Full-Stack để làm chủ trọn vẹn luồng sản phẩm — từ trải nghiệm UI/UX, tối ưu hiệu năng đến thiết kế API, cơ sở dữ liệu, bảo mật đa tầng và triển khai thực tế với Docker & CI/CD.
+I started with a deep appreciation for clean UI craft and smooth interactions, then expanded across the full stack so I can ship and operate complete products end-to-end — from design systems and Web Performance to API design, database indexing, defense-in-depth security, and Docker/CI-CD pipelines.
 
-- **Hiện đang tìm kiếm:** Cơ hội **Thực tập sinh (Intern) / Fresher Frontend hoặc Full-Stack** (Next.js, React, TypeScript, Node.js, Express, PostgreSQL, MongoDB) tại TP.HCM.
-- **Website / Portfolio:** [giakietdev.id.vn](https://giakietdev.id.vn)
-- **Liên hệ trực tiếp:** [giakiet2210.work@gmail.com](mailto:giakiet2210.work@gmail.com)
+- **Currently open to:** **Frontend / Full-Stack Intern & Fresher** opportunities (Next.js, React, TypeScript, Node.js, Express, PostgreSQL, MongoDB) in Ho Chi Minh City.
+- **Portfolio:** [giakietdev.id.vn](https://giakietdev.id.vn)
+- **Direct contact:** [giakiet2210.work@gmail.com](mailto:giakiet2210.work@gmail.com)
 
 <br/>
 
@@ -44,27 +44,27 @@ Bắt đầu từ niềm đam mê xây dựng giao diện web chỉn chu và mư
 
 ---
 
-## Hành Trình & Cột Mốc
+## Journey & Highlights
 
-| Thời gian | Vai trò / Hoạt động | Đơn vị / Dự án | Điểm nhấn |
+| Period | Role / Milestone | Organization / Project | Highlights |
 | :--- | :--- | :--- | :--- |
-| **2024 – Nay** | **Sinh viên CNTT (K24)** | ĐH Sư phạm Kỹ thuật TP.HCM (**HCMUTE**) | Tập trung phát triển Web Frontend/Full-Stack, kiến trúc phần mềm & tối ưu hiệu năng |
-| **12/2026** | **Hackathon Builder** | **HCMUTE Hackathon 2026** (`BitHawk`) | Tích hợp AI Security Shield chặn Prompt Injection & che dữ liệu nhạy cảm trên ứng dụng tài chính |
-| **2026** | **Open-Source Author** | [antigravity-custom-theme-skill](https://github.com/giakiet22102006/antigravity-custom-theme-skill) | Công cụ theme glassmorphism 60fps đa nền tảng (MIT) — đạt **74★ & 9 forks** từ cộng đồng dev |
+| **2024 – Present** | **IT Undergraduate (K24)** | HCMC Univ. of Technology & Education (**HCMUTE**) | Focusing on Frontend/Full-Stack Web Engineering, software architecture & performance |
+| **12/2026** | **Hackathon Builder** | **HCMUTE Hackathon 2026** (`BitHawk`) | Built an AI Security Shield blocking prompt injection & masking sensitive financial PII |
+| **2026** | **Open-Source Author** | [antigravity-custom-theme-skill](https://github.com/giakiet22102006/antigravity-custom-theme-skill) | Cross-platform 60fps glassmorphic theme engine (MIT) — **74★ & 9 forks** from the dev community |
 
 ---
 
-## Dự Án Tiêu Biểu
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/giakiet22102006/TravelVN">TravelVN (VN.TRAVEL) — Nền Tảng Đặt Tour Mini-OTA</a></h3>
-      <p>Hệ thống đặt tour đa ngày khởi hành &amp; cổng quản trị RBAC xây dựng với <b>Next.js 15, React, TypeScript, Prisma 6, PostgreSQL 16 &amp; Gemini AI</b>.</p>
+      <h3><a href="https://github.com/giakiet22102006/TravelVN">TravelVN (VN.TRAVEL) — Mini-OTA Booking Platform</a></h3>
+      <p>Multi-departure tour booking platform &amp; RBAC Admin Portal built with <b>Next.js 15, React 19, TypeScript, Prisma 6, PostgreSQL 16 &amp; Gemini AI</b>.</p>
       <ul>
-        <li>Giao diện tối ưu Desktop &amp; Mobile, kiểm thử tự động <b>Playwright E2E + 130 Vitest + 129 API E2E</b></li>
-        <li><b>Giữ chỗ nguyên tử 15 phút</b> (<code>updateMany</code> có điều kiện) chống oversell &amp; race condition</li>
-        <li><b>Signed Payment Webhook</b> (HMAC-SHA256 + <code>SELECT ... FOR UPDATE</code>) &amp; 12 ADRs + <code>EXPLAIN ANALYZE</code> benchmark</li>
+        <li>Responsive Desktop &amp; Mobile UI verified with <b>Playwright E2E + 130 Vitest + 129 API E2E</b></li>
+        <li><b>Atomic 15-min seat holds</b> (conditional <code>updateMany</code>) preventing oversell &amp; race conditions</li>
+        <li><b>Signed Payment Webhooks</b> (HMAC-SHA256 + <code>SELECT ... FOR UPDATE</code>), 12 ADRs &amp; <code>EXPLAIN ANALYZE</code> benchmarks</li>
       </ul>
       <p>
         <a href="https://travel-vn-kappa.vercel.app"><b>Live Demo → TravelVN</b></a> &nbsp;·&nbsp;
@@ -72,12 +72,12 @@ Bắt đầu từ niềm đam mê xây dựng giao diện web chỉn chu và mư
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/giakiet22102006/tuyen-dung-IT">VN.ITJobs — Tuyển Dụng IT &amp; Employer ATS</a></h3>
-      <p>Nền tảng tuyển dụng IT, hệ thống ATS duyệt CV, cổng Admin CMS &amp; trợ lý Gemini AI với <b>Tailwind CSS v4, Node.js, Express, MongoDB &amp; Docker</b>.</p>
+      <h3><a href="https://github.com/giakiet22102006/tuyen-dung-IT">VN.ITJobs — IT Job Board &amp; Employer ATS</a></h3>
+      <p>Full-stack IT recruitment platform, inline CV ATS, Admin CMS &amp; Gemini AI assistant built with <b>Tailwind CSS v4, Node.js, Express, MongoDB &amp; Docker</b>.</p>
       <ul>
-        <li><b>Zero-COLLSCAN</b> (Compound/Multikey Index): độ trễ <b>1–5 ms</b> trên 10.000 việc làm</li>
-        <li>Bảo mật đa tầng: HttpOnly JWT + <code>tokenVersion</code>, Admin 2FA/OTP, CSRF, kiểm tra Magic Bytes PDF</li>
-        <li><b>747 Jest tests + 5 Playwright E2E</b> &amp; CI/CD (Node 22, Docker SIGTERM)</li>
+        <li><b>Zero-COLLSCAN</b> (Compound/Multikey Indexes): <b>1–5 ms</b> query latency across 10,000 jobs</li>
+        <li>Defense-in-depth security: HttpOnly JWT + <code>tokenVersion</code>, Admin 2FA/OTP, CSRF, PDF Magic-Bytes validation</li>
+        <li><b>747 Jest tests + 5 Playwright E2E</b> &amp; CI/CD (Node 22, graceful Docker SIGTERM drain)</li>
       </ul>
       <p>
         <a href="https://vnitjobs.me"><b>Live Demo → vnitjobs.me</b></a> &nbsp;·&nbsp;
@@ -92,16 +92,16 @@ Bắt đầu từ niềm đam mê xây dựng giao diện web chỉn chu và mư
         &nbsp;
         <img src="https://img.shields.io/github/stars/giakiet22102006/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="GitHub Stars" align="absmiddle" />
       </h3>
-      <p>Dự án mã nguồn mở (<b>MIT License</b>) kết hợp <b>AI Agent Skill + Cross-platform CDP Daemon</b> (Node.js ≥ 22 zero-dependency WebSocket) giúp tạo và hot-reload giao diện glassmorphism 60fps trên Antigravity (Windows / macOS / Linux) với kiến trúc <i>Zero Live Blur</i> không gây lag cuộn — <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill"><b>Xem Repository →</b></a></p>
+      <p>Open-source (<b>MIT License</b>) <b>AI Agent Skill + Cross-Platform CDP Daemon</b> (zero-dependency Node.js ≥ 22 WebSocket) enabling live hot-reloaded 60fps glassmorphism themes across Windows, macOS &amp; Linux using a <i>Zero Live Blur</i> architecture that eliminates scroll jank — <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill"><b>Explore Repository →</b></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Kỹ Năng & Công Nghệ
+## Tech Stack
 
-| Nhóm | Công nghệ sử dụng |
+| Domain | Technologies |
 | :--- | :--- |
 | **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white) ![Pug](https://img.shields.io/badge/Pug_SSR-A86454?style=flat-square&logo=pug&logoColor=white) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST_%26_OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) |
