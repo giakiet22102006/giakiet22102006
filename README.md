@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-giakiet--portfolio.vercel.app-D9381E?style=flat-square&logo=vercel&logoColor=white)](https://giakiet-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-giakietdev.id.vn-D9381E?style=flat-square&logo=vercel&logoColor=white)](https://giakietdev.id.vn)
 [![Email](https://img.shields.io/badge/Email-giakiet2210.work%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:giakiet2210.work@gmail.com)
 [![TravelVN Live](https://img.shields.io/badge/Live_Demo-TravelVN-10B981?style=flat-square&logo=vercel&logoColor=white)](https://travel-vn-kappa.vercel.app)
 [![VN.ITJobs Live](https://img.shields.io/badge/Live_Demo-vnitjobs.me-0088FF?style=flat-square&logo=vercel&logoColor=white)](https://vnitjobs.me)
@@ -25,7 +25,7 @@ Xin chào, mình là **Nguyễn Gia Kiệt** — sinh viên Công nghệ Thông 
 Bắt đầu từ niềm đam mê xây dựng giao diện web chỉn chu và mượt mà, mình mở rộng sang Full-Stack để làm chủ trọn vẹn luồng sản phẩm — từ trải nghiệm UI/UX, tối ưu hiệu năng đến thiết kế API, cơ sở dữ liệu, bảo mật đa tầng và triển khai thực tế với Docker & CI/CD.
 
 - **Hiện đang tìm kiếm:** Cơ hội **Thực tập sinh (Intern) / Fresher Frontend hoặc Full-Stack** (Next.js, React, TypeScript, Node.js, Express, PostgreSQL, MongoDB) tại TP.HCM.
-- **Website / Portfolio:** [giakiet-portfolio.vercel.app](https://giakiet-portfolio.vercel.app)
+- **Website / Portfolio:** [giakietdev.id.vn](https://giakietdev.id.vn)
 - **Liên hệ trực tiếp:** [giakiet2210.work@gmail.com](mailto:giakiet2210.work@gmail.com)
 
 <br/>
