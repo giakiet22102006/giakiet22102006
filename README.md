@@ -7,6 +7,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-giakietdev.id.vn-B8350E?style=flat-square&logo=vercel&logoColor=white)](https://giakietdev.id.vn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-giakietdev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giakietdev)
 [![Email](https://img.shields.io/badge/Email-giakiet2210.work%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:giakiet2210.work@gmail.com)
 [![TravelVN Live](https://img.shields.io/badge/Live_Demo-TravelVN-10B981?style=flat-square&logo=vercel&logoColor=white)](https://travel-vn-kappa.vercel.app)
 [![VN.ITJobs Live](https://img.shields.io/badge/Live_Demo-vnitjobs.me-0088FF?style=flat-square&logo=vercel&logoColor=white)](https://vnitjobs.me)
@@ -30,6 +31,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
 
 - **Currently open to:** **Frontend / Full-Stack Intern & Fresher** opportunities (Next.js, React, TypeScript, Node.js, Express, PostgreSQL, MongoDB) in Ho Chi Minh City.
 - **Portfolio:** [giakietdev.id.vn](https://giakietdev.id.vn)
+- **LinkedIn:** [linkedin.com/in/giakietdev](https://www.linkedin.com/in/giakietdev)
 - **Direct contact:** [giakiet2210.work@gmail.com](mailto:giakiet2210.work@gmail.com)
 
 <br/>
