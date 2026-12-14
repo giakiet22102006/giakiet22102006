@@ -9,16 +9,42 @@
 
 </div>
 
+<div align="center">
+
+*"Xây dựng giao diện tinh tế — làm chủ hệ thống từ pixel đến database."*
+
+</div>
+
 ---
 
 ## Giới Thiệu
 
-Xin chào, mình là **Nguyễn Gia Kiệt** — sinh viên Công nghệ Thông tin tại **TP. Hồ Chí Minh**, định hướng **Frontend & Full-Stack Web Developer**.
+Xin chào, mình là **Nguyễn Gia Kiệt** — sinh viên Công nghệ Thông tin (K24, **HCMUTE**) tại **TP. Hồ Chí Minh**, định hướng **Frontend & Full-Stack Web Developer**.
 
 Bắt đầu từ niềm đam mê xây dựng giao diện web chỉn chu và mượt mà, mình mở rộng sang Full-Stack để làm chủ trọn vẹn luồng sản phẩm — từ trải nghiệm UI/UX, tối ưu hiệu năng đến thiết kế API, cơ sở dữ liệu, bảo mật đa tầng và triển khai thực tế với Docker & CI/CD.
 
 - **Hiện đang tìm kiếm:** Cơ hội **Thực tập sinh (Intern) / Fresher Frontend hoặc Full-Stack** (Next.js, React, TypeScript, Node.js, Express, PostgreSQL, MongoDB) tại TP.HCM.
 - **Liên hệ trực tiếp:** [giakiet2210.work@gmail.com](mailto:giakiet2210.work@gmail.com)
+
+<br/>
+
+<div align="center">
+
+| **74★ / 9 Forks** | **1,000+** | **2+ Live Apps** | **1–5 ms** |
+| :---: | :---: | :---: | :---: |
+| Open-Source Traction | Automated Tests (Unit · API · E2E) | Production Deployments | Query Latency (Zero-COLLSCAN) |
+
+</div>
+
+---
+
+## Hành Trình & Cột Mốc
+
+| Thời gian | Vai trò / Hoạt động | Đơn vị / Dự án | Điểm nhấn |
+| :--- | :--- | :--- | :--- |
+| **2024 – Nay** | **Sinh viên CNTT (K24)** | ĐH Sư phạm Kỹ thuật TP.HCM (**HCMUTE**) | Tập trung phát triển Web Frontend/Full-Stack, kiến trúc phần mềm & tối ưu hiệu năng |
+| **12/2026** | **Hackathon Builder** | **HCMUTE Hackathon 2026** (`BitHawk`) | Tích hợp AI Security Shield chặn Prompt Injection & che dữ liệu nhạy cảm trên ứng dụng tài chính |
+| **2026** | **Open-Source Author** | [antigravity-custom-theme-skill](https://github.com/giakiet22102006/antigravity-custom-theme-skill) | Công cụ theme glassmorphism 60fps đa nền tảng (MIT) — đạt **74★ & 9 forks** từ cộng đồng dev |
 
 ---
 
