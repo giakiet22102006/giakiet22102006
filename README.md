@@ -1,4 +1,8 @@
-<img src="./banner.svg?v=4" alt="Nguyễn Gia Kiệt — Frontend & Full-Stack Developer" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
+  <img src="./banner-light.svg" alt="Nguyễn Gia Kiệt — Frontend & Full-Stack Engineer" width="100%" />
+</picture>
 
 <div align="center">
 
