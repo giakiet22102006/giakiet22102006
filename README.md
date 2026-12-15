@@ -11,6 +11,7 @@
 [![Email](https://img.shields.io/badge/Email-giakiet2210.work%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:giakiet2210.work@gmail.com)
 [![TravelVN Live](https://img.shields.io/badge/Live_Demo-TravelVN-10B981?style=flat-square&logo=vercel&logoColor=white)](https://travel-vn-kappa.vercel.app)
 [![VN.ITJobs Live](https://img.shields.io/badge/Live_Demo-vnitjobs.me-0088FF?style=flat-square&logo=vercel&logoColor=white)](https://vnitjobs.me)
+[![ChemVerse VN Live](https://img.shields.io/badge/Live_Demo-ChemVerse_VN-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://chem-verse-vn.vercel.app)
 [![Views](https://komarev.com/ghpvc/?username=giakiet22102006&color=B8350E&style=flat-square&label=Views)](https://github.com/giakiet22102006)
 
 </div>
@@ -38,7 +39,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
 
 <div align="center">
 
-| **75★ / 9 Forks** | **1,000+** | **3+ Live Apps** | **1–5 ms** |
+| **75★ / 9 Forks** | **1,100+** | **4+ Live Apps** | **1–5 ms** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests (Unit · API · E2E) | Production Deployments | Query Latency (Zero-COLLSCAN) |
 
@@ -88,13 +89,35 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/giakiet22102006/ChemVerseVN">ChemVerse VN — 3D Chemistry Lab &amp; EdTech</a></h3>
+      <p>3-portal EdTech platform (Student, Teacher, Admin), THPT 2025 exam grader &amp; Socratic AI built with <b>Next.js 15, Three.js, KaTeX, Prisma 6, PostgreSQL 16 &amp; Redis</b>.</p>
+      <ul>
+        <li><b>WebGL 3D Molecular Lab</b> (58 VSEPR compounds), 118-element IUPAC table &amp; exact rational redox balancer</li>
+        <li><b>Single-Device Session Lock</b> (Edge WebCrypto + SSE/Redis kick-out), 128-bit Nonce CSP &amp; Live Proctoring</li>
+        <li><b>41 pages · 58 APIs · 102+ tests</b>, Streamable HTTP <b>MCP Server</b>, OpenAPI 3.1 &amp; <code>npx chemverse-vn</code> CLI</li>
+      </ul>
+      <p>
+        <a href="https://chem-verse-vn.vercel.app"><b>Live Demo → ChemVerse VN</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/giakiet22102006/ChemVerseVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>
         <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill">Antigravity Custom Theme Skill</a>
         &nbsp;
         <img src="https://img.shields.io/github/stars/giakiet22102006/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="GitHub Stars" align="absmiddle" />
       </h3>
-      <p>Open-source (<b>MIT License</b>) <b>AI Agent Skill + Cross-Platform CDP Daemon</b> (zero-dependency Node.js ≥ 22 WebSocket) enabling live hot-reloaded 60fps glassmorphism themes across Windows, macOS &amp; Linux using a <i>Zero Live Blur</i> architecture that eliminates scroll jank — <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill"><b>Explore Repository →</b></a></p>
+      <p>Open-source (<b>MIT License</b>) <b>AI Agent Skill + Cross-Platform CDP Daemon</b> enabling live hot-reloaded 60fps glassmorphism themes across Windows, macOS &amp; Linux.</p>
+      <ul>
+        <li><b>Zero Live Blur 60fps</b> architecture via pre-baked offscreen Canvas textures eliminating Electron scroll jank</li>
+        <li><b>Zero-dependency Node.js ≥ 22</b> native WebSocket daemon with <code>evenodd clip-path</code> split-browser cutouts</li>
+        <li><b>75★ &amp; 9 forks</b> with 1-click PowerShell, LaunchAgent &amp; systemd installers</li>
+      </ul>
+      <p>
+        <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill"><b>Explore Repository →</b></a> &nbsp;·&nbsp;
+        <a href="https://giakietdev.id.vn/projects/antigravity-custom-theme-skill"><b>Case Study</b></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -105,7 +128,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white) ![Pug](https://img.shields.io/badge/Pug_SSR-A86454?style=flat-square&logo=pug&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Pug](https://img.shields.io/badge/Pug_SSR-A86454?style=flat-square&logo=pug&logoColor=white) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST_%26_OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) |
 | **Database & Cache** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Upstash_Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
 | **DevOps, QA & AI** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Gemini AI](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) |
