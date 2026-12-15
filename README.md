@@ -38,7 +38,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
 
 <div align="center">
 
-| **74★ / 9 Forks** | **1,000+** | **3+ Live Apps** | **1–5 ms** |
+| **75★ / 9 Forks** | **1,000+** | **3+ Live Apps** | **1–5 ms** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests (Unit · API · E2E) | Production Deployments | Query Latency (Zero-COLLSCAN) |
 
@@ -52,7 +52,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
 | :--- | :--- | :--- | :--- |
 | **2024 – Present** | **IT Undergraduate (K24)** | HCMC Univ. of Technology & Education (**HCMUTE**) | Focusing on Frontend/Full-Stack Web Engineering, software architecture & performance |
 | **12/2026** | **Hackathon Builder** | **HCMUTE Hackathon 2026** (`BitHawk`) | Built an AI Security Shield blocking prompt injection & masking sensitive financial PII |
-| **2026** | **Open-Source Author** | [antigravity-custom-theme-skill](https://github.com/giakiet22102006/antigravity-custom-theme-skill) | Cross-platform 60fps glassmorphic theme engine (MIT) — **74★ & 9 forks** from the dev community |
+| **2026** | **Open-Source Author** | [antigravity-custom-theme-skill](https://github.com/giakiet22102006/antigravity-custom-theme-skill) | Cross-platform 60fps glassmorphic theme engine (MIT) — **75★ & 9 forks** from the dev community |
 
 ---
 
@@ -62,9 +62,9 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/giakiet22102006/TravelVN">TravelVN (VN.TRAVEL) — Mini-OTA Booking Platform</a></h3>
-      <p>Multi-departure tour booking platform &amp; RBAC Admin Portal built with <b>Next.js 15, React 19, TypeScript, Prisma 6, PostgreSQL 16 &amp; Gemini AI</b>.</p>
+      <p>Multi-departure tour booking platform, RBAC Admin Portal &amp; <code>@google/genai</code> SSE assistant built with <b>Next.js 15, React 19, TypeScript, Prisma 6 &amp; PostgreSQL 16</b>.</p>
       <ul>
-        <li>Responsive Desktop &amp; Mobile UI verified with <b>Playwright E2E + 130 Vitest + 129 API E2E</b></li>
+        <li>Adaptive 3B branding, 60fps Member Splash &amp; <b>141 Vitest + 129 API E2E + 4 Playwright specs</b></li>
         <li><b>Atomic 15-min seat holds</b> (conditional <code>updateMany</code>) preventing oversell &amp; race conditions</li>
         <li><b>Signed Payment Webhooks</b> (HMAC-SHA256 + <code>SELECT ... FOR UPDATE</code>), 12 ADRs &amp; <code>EXPLAIN ANALYZE</code> benchmarks</li>
       </ul>
@@ -75,11 +75,11 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/giakiet22102006/tuyen-dung-IT">VN.ITJobs — IT Job Board &amp; Employer ATS</a></h3>
-      <p>Full-stack IT recruitment platform, inline CV ATS, Admin CMS &amp; Gemini AI assistant built with <b>Tailwind CSS v4, Node.js, Express, MongoDB &amp; Docker</b>.</p>
+      <p>Full-stack IT recruitment platform, Installable PWA, inline CV ATS &amp; Admin CMS built with <b>Pug SSR, Tailwind CSS v4, Node.js, Express, MongoDB &amp; Docker</b>.</p>
       <ul>
         <li><b>Zero-COLLSCAN</b> (Compound/Multikey Indexes): <b>1–5 ms</b> query latency across 10,000 jobs</li>
         <li>Defense-in-depth security: HttpOnly JWT + <code>tokenVersion</code>, Admin 2FA/OTP, CSRF, PDF Magic-Bytes validation</li>
-        <li><b>747 Jest tests + 5 Playwright E2E</b> &amp; CI/CD (Node 22, graceful Docker SIGTERM drain)</li>
+        <li><b>754 Jest tests (67 suites) + 5 Playwright E2E</b>, View Transitions PWA &amp; graceful Docker SIGTERM</li>
       </ul>
       <p>
         <a href="https://vnitjobs.me"><b>Live Demo → vnitjobs.me</b></a> &nbsp;·&nbsp;
