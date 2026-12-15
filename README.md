@@ -39,7 +39,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
 
 <div align="center">
 
-| **75★ / 9 Forks** | **1,100+** | **4+ Live Apps** | **1–5 ms** |
+| **76★ / 9 Forks** | **1,100+** | **4+ Live Apps** | **1–5 ms** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests (Unit · API · E2E) | Production Deployments | Query Latency (Zero-COLLSCAN) |
 
@@ -53,7 +53,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
 | :--- | :--- | :--- | :--- |
 | **2024 – Present** | **IT Undergraduate (K24)** | HCMC Univ. of Technology & Education (**HCMUTE**) | Focusing on Frontend/Full-Stack Web Engineering, software architecture & performance |
 | **12/2026** | **Hackathon Builder** | **HCMUTE Hackathon 2026** (`BitHawk`) | Built an AI Security Shield blocking prompt injection & masking sensitive financial PII |
-| **2026** | **Open-Source Author** | [antigravity-custom-theme-skill](https://github.com/giakiet22102006/antigravity-custom-theme-skill) | Cross-platform 60fps glassmorphic theme engine (MIT) — **75★ & 9 forks** from the dev community |
+| **2026** | **Open-Source Author** | [antigravity-custom-theme-skill](https://github.com/giakiet22102006/antigravity-custom-theme-skill) | Cross-platform 60fps glassmorphic theme engine **v2.0** (MIT) — **76★ & 9 forks** from the dev community |
 
 ---
 
@@ -65,7 +65,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
       <h3><a href="https://github.com/giakiet22102006/TravelVN">TravelVN (VN.TRAVEL) — Mini-OTA Booking Platform</a></h3>
       <p>Multi-departure tour booking platform, RBAC Admin Portal &amp; <code>@google/genai</code> SSE assistant built with <b>Next.js 15, React 19, TypeScript, Prisma 6 &amp; PostgreSQL 16</b>.</p>
       <ul>
-        <li>Adaptive 3B branding, 60fps Member Splash &amp; <b>141 Vitest + 129 API E2E + 4 Playwright specs</b></li>
+        <li>Adaptive 3B branding, 60fps Member Splash &amp; <b>154 Vitest + 129 API E2E + 4 Playwright specs</b></li>
         <li><b>Atomic 15-min seat holds</b> (conditional <code>updateMany</code>) preventing oversell &amp; race conditions</li>
         <li><b>Signed Payment Webhooks</b> (HMAC-SHA256 + <code>SELECT ... FOR UPDATE</code>), 12 ADRs &amp; <code>EXPLAIN ANALYZE</code> benchmarks</li>
       </ul>
@@ -80,7 +80,7 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
       <ul>
         <li><b>Zero-COLLSCAN</b> (Compound/Multikey Indexes): <b>1–5 ms</b> query latency across 10,000 jobs</li>
         <li>Defense-in-depth security: HttpOnly JWT + <code>tokenVersion</code>, Admin 2FA/OTP, CSRF, PDF Magic-Bytes validation</li>
-        <li><b>754 Jest tests (67 suites) + 5 Playwright E2E</b>, View Transitions PWA &amp; graceful Docker SIGTERM</li>
+        <li><b>754 Jest tests (67 suites) + 5 Playwright E2E</b>, 0-warning ESLint CI &amp; graceful Docker SIGTERM</li>
       </ul>
       <p>
         <a href="https://vnitjobs.me"><b>Live Demo → vnitjobs.me</b></a> &nbsp;·&nbsp;
@@ -104,15 +104,15 @@ I started with a deep appreciation for clean UI craft and smooth interactions, t
     </td>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill">Antigravity Custom Theme Skill</a>
+        <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill">Antigravity Custom Theme Skill v2.0</a>
         &nbsp;
         <img src="https://img.shields.io/github/stars/giakiet22102006/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="GitHub Stars" align="absmiddle" />
       </h3>
-      <p>Open-source (<b>MIT License</b>) <b>AI Agent Skill + Cross-Platform CDP Daemon</b> enabling live hot-reloaded 60fps glassmorphism themes across Windows, macOS &amp; Linux.</p>
+      <p>Open-source (<b>MIT License</b>) <b>Modular CDP Theme Engine &amp; AI Agent Skill</b> delivering 60fps glassmorphism, local video wallpapers, opt-in FX &amp; EN/VI Studio across Win/macOS/Linux.</p>
       <ul>
-        <li><b>Zero Live Blur 60fps</b> architecture via pre-baked offscreen Canvas textures eliminating Electron scroll jank</li>
-        <li><b>Zero-dependency Node.js ≥ 22</b> native WebSocket daemon with <code>evenodd clip-path</code> split-browser cutouts</li>
-        <li><b>75★ &amp; 9 forks</b> with 1-click PowerShell, LaunchAgent &amp; systemd installers</li>
+        <li><b>Zero Live Blur 60fps</b> (pre-baked Canvas), 5 Dark/Light presets &amp; WCAG ≥ 4.5:1 Auto-Match Colors</li>
+        <li><b>7-module pure Node.js ≥ 22</b> bundler, loopback HTTP 206 video server, <code>doctor.js</code> &amp; <code>evenodd clip-path</code></li>
+        <li><b>76★ &amp; 9 forks</b> · Opt-in 30fps Ambient FX, 3 Anime Chibi Companion packs &amp; 1-click installers</li>
       </ul>
       <p>
         <a href="https://github.com/giakiet22102006/antigravity-custom-theme-skill"><b>Explore Repository →</b></a> &nbsp;·&nbsp;
