@@ -29,7 +29,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 
 <div align="center">
 
-| **76★ / 9 Forks** | **1,100+** | **4+ Live Apps** | **1–5 ms** |
+| **77★ / 8 Forks** | **1,100+** | **4+ Live Apps** | **1–5 ms** |
 | :---: | :---: | :---: | :---: |
 | Open-Source Traction | Automated Tests | Production Apps | Query Latency (0 COLLSCAN) |
 
@@ -66,16 +66,16 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
       <p>3-portal EdTech, THPT 2025 grader &amp; WebGL 3D lab (<b>Next.js 15, Three.js, KaTeX, Prisma 6, Redis</b>).</p>
       <ul>
         <li>58 VSEPR 3D molecules, Single-Device Session Lock (SSE/Redis) &amp; 128-bit Nonce CSP</li>
-        <li><b>41 pages · 58 APIs · 102+ tests</b>, Streamable HTTP MCP Server &amp; <code>npx chemverse-vn</code></li>
+        <li><b>41 pages · 58 APIs · 120 tests</b>, Streamable HTTP MCP Server &amp; <code>npx chemverse-vn</code></li>
       </ul>
       <p><a href="https://chem-verse-vn.vercel.app"><b>Live Demo →</b></a> · <a href="https://github.com/giakietdev/ChemVerseVN/blob/main/docs/REVIEWER_GUIDE.md"><b>Reviewer Guide</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/giakietdev/antigravity-custom-theme-skill">Antigravity Custom Theme Skill v2.0</a> <img src="https://img.shields.io/github/stars/giakietdev/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="Stars" align="absmiddle" /></h3>
+      <h3><a href="https://github.com/giakietdev/antigravity-custom-theme-skill">Antigravity Custom Theme Skill v2.0.1</a> <img src="https://img.shields.io/github/stars/giakietdev/antigravity-custom-theme-skill?style=flat-square&color=fbbf24" alt="Stars" align="absmiddle" /></h3>
       <p>Open-source (MIT) 60fps CDP theme engine &amp; AI skill (<b>Pure Node.js ≥ 22, Win/macOS/Linux</b>).</p>
       <ul>
         <li>Zero Live Blur 60fps glass, 5 presets, WCAG ≥ 4.5:1 Auto-Match &amp; loopback video server</li>
-        <li><b>76★ &amp; 9 forks</b> · Opt-in Ambient FX, 3 Anime Chibi packs &amp; EN/VI Studio</li>
+        <li><b>77★ &amp; 8 forks</b> · Opt-in Ambient FX, 3 Anime Chibi packs &amp; EN/VI Studio</li>
       </ul>
       <p><a href="https://github.com/giakietdev/antigravity-custom-theme-skill"><b>Explore Repo →</b></a> · <a href="https://giakietdev.id.vn/projects/antigravity-custom-theme-skill"><b>Case Study</b></a></p>
     </td>
@@ -90,7 +90,7 @@ I ship end-to-end products across UI craft, Web Performance, database indexing, 
 | :--- | :--- | :--- | :--- |
 | **2024–Present** | IT Undergraduate (K24) | **HCMUTE** | Frontend/Full-Stack engineering, architecture & performance |
 | **12/2026** | Hackathon Builder | **HCMUTE Hackathon (`BitHawk`)** | AI Security Shield blocking prompt injection & masking PII |
-| **2026** | Open-Source Author | [antigravity-custom-theme-skill](https://github.com/giakietdev/antigravity-custom-theme-skill) | 60fps glassmorphic theme engine v2.0 (MIT) — **76★ & 9 forks** |
+| **2026** | Open-Source Author | [antigravity-custom-theme-skill](https://github.com/giakietdev/antigravity-custom-theme-skill) | 60fps glassmorphic theme engine v2.0.1 (MIT) — **77★ & 8 forks** |
 
 ---
 
